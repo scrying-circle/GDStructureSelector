@@ -1,0 +1,73 @@
+-- "LLVM_VER" not set, leaving blank
+-- "CLANG_VER" not set, leaving blank
+-- "LLVM_PATH" not set, leaving blank
+-- LLVM major version: 20
+-- Using existing symlinks, skipping generation
+-- Found Geode: /home/museofsilence/Documents/Geode
+-- Version: 5.0.0, tag: beta.2 (type: Beta, number: 2)
+-- No override path for bindings provided, using CPM to clone default. If you would like to use a separate clone of the bindings repo (for example in order to be able to efficiently change and contribute new bindings) then set GEODE_BINDINGS_REPO_PATH to where you have cloned the repository (system environment variables are supported).
+-- CPM: Adding package bindings@ (main)
+-- Populating bindings
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/museofsilence/coding/StructureSelector/build-win/_deps/bindings-subbuild
+[ 11%] Performing update step for 'bindings-populate'
+-- Fetching latest from the remote origin
+[ 22%] No patch step for 'bindings-populate'
+[ 33%] No configure step for 'bindings-populate'
+[ 44%] No build step for 'bindings-populate'
+[ 55%] No install step for 'bindings-populate'
+[ 66%] No test step for 'bindings-populate'
+[ 77%] Completed 'bindings-populate'
+[100%] Built target bindings-populate
+-- Looking for ccache/sccache
+-- Looking for ccache/sccache - not found
+Not using a caching compiler (ccache/sccache). It is recommended to install one to improve build times.
+We recommend sccache, check its README for installation instructions, normally you can just use your usual package manager (e.g. 'scoop install sccache').
+Because of this, PCH will be enabled.
+-- Pre-compiled headers - ON
+-- Found Geode CLI: /usr/bin/geode (version 3.7.3)
+-- CPM: Adding package result@1.4.1 (v1.4.1 at /home/museofsilence/Documents/junk/result/1b9c)
+-- CPM: Adding package json@3.3.0 (v3.3.0 at /home/museofsilence/Documents/junk/json/75ca)
+INFOSwitching to C++23 mode
+-- CPM: Adding package nontype_functional@8 (8ec2e09 at /home/museofsilence/Documents/junk/nontype_functional/8abc)
+-- {fmt} version: 12.1.0
+-- Build type: RelWithDebInfo
+-- CPM: Adding package fmt@12.1.0 (12.1.0 at /home/museofsilence/Documents/junk/fmt/6226)
+-- Arc features: time
+-- CPM: arc: Adding package asp2@7 (7ba2827 at /home/museofsilence/Documents/junk/asp2/cb29)
+-- CPM: Adding package arc@1.5.3 (v1.5.3 at /home/museofsilence/Documents/junk/arc/bffe)
+-- CPM: Adding package TulipHook@3.1.7 (v3.1.7 at /home/museofsilence/Documents/junk/tuliphook/fe97)
+-- Using cached Codegen
+-- Skipping building Codegen
+-- Running Codegen
+'./Codegen' 'Win64' '/home/museofsilence/coding/StructureSelector/build-win/_deps/bindings-src/bindings/2.2081' '/home/museofsilence/coding/StructureSelector/build-win/bindings/bindings'
+-- Setting up StructureSelector
+-- Mod scryingcircle.structureselector is compiling for Geode version 5.0.0-beta.2
+| Info | Dependency 'geode.node-ids' found in cache
+| Done | All dependencies resolved
+-- Configuring done (4.5s)
+-- Generating done (0.4s)
+-- Build files have been written to: /home/museofsilence/coding/StructureSelector/build-win
+[ 10%] Built target fmt
+[ 17%] Built target asp
+[ 25%] Built target arc
+[ 85%] Built target GeodeBindings
+[ 89%] Building CXX object CMakeFiles/StructureSelector.dir/src/main.cpp.obj
+In file included from <built-in>:1:
+In file included from /home/museofsilence/coding/StructureSelector/build-win/CMakeFiles/StructureSelector.dir/cmake_pch.hxx:6:
+In file included from /home/museofsilence/Documents/Geode/loader/include/Geode/Geode.hpp:7:
+/home/museofsilence/Documents/Geode/loader/include/Geode/modify/Modify.hpp:525:17: error: static assertion failed due to requirement 'alwaysFalse<MyEditorPauseLayer>': Modified class not recognized, please include <Geode/modify/ClassName.hpp> to be able to use it.
+  525 |                 alwaysFalse<Derived>,
+      |                 ^~~~~~~~~~~~~~~~~~~~
+/home/museofsilence/Documents/Geode/loader/include/Geode/modify/Modify.hpp:544:61: note: in instantiation of member function 'geode::modifier::ModifyDerive<MyEditorPauseLayer, EditorPauseLayer>::ModifyDerive' requested here
+  544 |         static inline modifier::ModifyDerive<Derived, Base> s_apply;
+      |                                                             ^
+/home/museofsilence/Documents/Geode/loader/include/Geode/modify/Modify.hpp:546:50: note: in instantiation of static data member 'geode::Modify<MyEditorPauseLayer, EditorPauseLayer>::s_apply' requested here
+  546 |         static inline auto s_applyRef = &Modify::s_apply;
+      |                                                  ^
+1 error generated.
+gmake[2]: *** [CMakeFiles/StructureSelector.dir/build.make:98: CMakeFiles/StructureSelector.dir/src/main.cpp.obj] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:301: CMakeFiles/StructureSelector.dir/all] Error 2
+gmake: *** [Makefile:136: all] Error 2
+| Fail | CMake build returned code 2

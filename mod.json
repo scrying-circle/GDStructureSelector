@@ -1,0 +1,157 @@
+{
+	"geode": "5.0.0-beta.2",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "scryingcircle.structureselector",
+	"name": "StructureSelector",
+	"version": "v1.0.0",
+	"developer": "scryingcircle",
+	"description": "",
+	"dependencies": {
+		"geode.node-ids": ">=v1.20.0"
+	},
+	"resources": {
+		"sprites": [
+			"resources/icon.png"
+		]
+	},
+	"settings": {
+		"auto-structure-select": {
+			"name": "Auto Structure Select",
+			"description": "Automatically select the entire structure when an object is selected",
+			"type": "bool",
+			"default": false
+		},
+		"show-settings-in-editor": {
+			"name": "Show Settings Button in Editor",
+			"description": "Show a button in the editor pause menu to open this mod's settings",
+			"type": "bool",
+			"default": true
+		},
+		"include-spikes-on-blocks": {
+			"name": "Include Spikes on Blocks",
+			"description": "Treat spikes and blocks as the same category for structure selection",
+			"type": "bool",
+			"default": false
+		},
+		"enforce-same-object": {
+			"name": "Enforce Same Object",
+			"description": "Only select objects with the same Object ID as the seed",
+			"type": "bool",
+			"default": false
+		},
+		"no-leaves": {
+			"name": "No Leaves",
+			"description": "Do not add leaf objects to the structure selection",
+			"type": "bool",
+			"default": false
+		},
+		"proximity-threshold": {
+			"name": "Proximity Threshold",
+			"description": "The distance threshold for considering objects connected",
+			"type": "float",
+			"default": 0.5,
+			"min": -20.0,
+			"max": 20.0,
+			"control": {
+				"slider": true
+			}
+		},
+		"hazard-proximity-bonus": {
+			"name": "Additional Hazard Proximity",
+			"description": "Extra proximity added when either object is a hazard (e.g. spikes), to account for particularly misleading hitboxes. Applied once per hazard, so doubled when both objects are hazards.",
+			"type": "float",
+			"default": 5.0,
+			"min": -20.0,
+			"max": 20.0,
+			"control": {
+				"slider": true
+			}
+		},
+		"z-layer-above": {
+			"name": "Z-Layer Above Range",
+			"description": "How many Z-layers above the seed to include in the search",
+			"type": "int",
+			"default": 1,
+			"min": 0,
+			"max": 5
+		},
+		"z-layer-below": {
+			"name": "Z-Layer Below Range",
+			"description": "How many Z-layers below the seed to include in the search",
+			"type": "int",
+			"default": 0,
+			"min": 0,
+			"max": 5
+		},
+		"superiority-title": {
+			"type": "title",
+			"name": "Tab Superiority",
+			"description": "Control panel for which building tabs are considered superior."
+		},
+		"superior-tab-1": {
+			"name": "Tab 1 (Blocks)",
+			"type": "bool",
+			"default": true
+		},
+		"superior-tab-2": {
+			"name": "Tab 2 (Outlines)",
+			"type": "bool",
+			"default": true
+		},
+		"superior-tab-3": {
+			"name": "Tab 3 (Slopes)",
+			"type": "bool",
+			"default": false
+		},
+		"superior-tab-4": {
+			"name": "Tab 4 (Spikes)",
+			"type": "bool",
+			"default": true
+		},
+		"superior-tab-5": {
+			"name": "Tab 5 (3D Lines)",
+			"type": "bool",
+			"default": true
+		},
+		"superior-tab-6": {
+			"name": "Tab 6 (Modifiers)",
+			"type": "bool",
+			"default": true
+		},
+		"superior-tab-7": {
+			"name": "Tab 7 (Animated)",
+			"type": "bool",
+			"default": false
+		},
+		"superior-tab-8": {
+			"name": "Tab 8 (Pixel Blocks)",
+			"type": "bool",
+			"default": true
+		},
+		"superior-tab-9": {
+			"name": "Tab 9 (Collectables)",
+			"type": "bool",
+			"default": false
+		},
+		"superior-tab-10": {
+			"name": "Tab 10 (Particles)",
+			"type": "bool",
+			"default": false
+		},
+		"superior-tab-11": {
+			"name": "Tab 11 (Glow)",
+			"type": "bool",
+			"default": false
+		},
+		"superior-tab-12": {
+			"name": "Tab 12 (Saws/Air Deco)",
+			"type": "bool",
+			"default": false
+		}
+	}
+}
